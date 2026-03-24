@@ -1,0 +1,11 @@
+1. django-admin startproject Assistant
+
+2. cd Assistant
+
+3. django-admin startapp main_app
+
+4. Зарегистрировать приложение в проекте (в файле settings.py в INSTALLED_APPS)
+
+
+Для запуска проекта 
+python3 manage.py runserver 
